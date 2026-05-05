@@ -13,3 +13,6 @@ data/raw/
 
 # Outputs (optional)
 outputs/
+
+Dataset_Social_Media_Analytics.csv
+*.csv
